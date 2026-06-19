@@ -1,0 +1,6 @@
+{
+  "host": "http://localhost:11434",
+  "model": "qwen3.5:9b",
+  "system_prompt": "Ты полезный ассистент. Отвечай кратко, по делу и на русском языке.",
+  "speak_responses": true
+}

@@ -6,7 +6,7 @@ echo "  AI Agent"
 echo "================================"
 echo
 echo "  1) TTS — озвучка текста (Silero)"
-echo "  2) AI Local — скоро"
+echo "  2) AI Local — чат Qwen 3.5 + озвучка"
 echo "  q) Выход"
 echo
 
@@ -17,7 +17,7 @@ case "$choice" in
         exec ./tts/run.sh
         ;;
     2|local|ai-local)
-        echo "AI Local ещё в разработке. Смотри ai-local/README.md"
+        exec ./ai-local/run.sh
         ;;
     q|Q|exit|выход)
         exit 0

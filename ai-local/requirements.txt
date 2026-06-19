@@ -1,0 +1,2 @@
+-r ../tts/requirements.txt
+httpx>=0.27

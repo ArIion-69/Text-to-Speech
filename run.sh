@@ -1,17 +1,29 @@
 #!/bin/bash
 cd "$(dirname "$0")"
 
-VENV="$HOME/.venvs/tts-ru"
+echo "================================"
+echo "  AI Agent"
+echo "================================"
+echo
+echo "  1) TTS — озвучка текста (Silero)"
+echo "  2) AI Local — скоро"
+echo "  q) Выход"
+echo
 
-if [ ! -d "$VENV" ]; then
-    echo "Создаю окружение в $VENV ..."
-    python3.12 -m venv "$VENV"
-    "$VENV/bin/pip" install -r requirements.txt
-fi
+read -r -p "Выбор: " choice
 
-if ! "$VENV/bin/python" -c "import silero" 2>/dev/null; then
-    echo "Устанавливаю зависимости..."
-    "$VENV/bin/pip" install -r requirements.txt
-fi
-
-"$VENV/bin/python" tts_console.py
+case "$choice" in
+    1|tts|TTS)
+        exec ./tts/run.sh
+        ;;
+    2|local|ai-local)
+        echo "AI Local ещё в разработке. Смотри ai-local/README.md"
+        ;;
+    q|Q|exit|выход)
+        exit 0
+        ;;
+    *)
+        echo "Неизвестный выбор: $choice"
+        exit 1
+        ;;
+esac

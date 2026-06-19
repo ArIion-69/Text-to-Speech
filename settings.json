@@ -1,0 +1,10 @@
+{
+  "speaker": "xenia",
+  "sample_rate": 48000,
+  "put_accent": true,
+  "put_yo": true,
+  "put_stress_homo": true,
+  "put_yo_homo": true,
+  "stress_single_vowel": true,
+  "intensity": 3
+}
